@@ -48,6 +48,9 @@ const DINING_LINKS = [
     { name: "Smash House MD", link: "https://www.facebook.com/smashhousemd/" },
     { name: "T&J’s Cove", link: "https://www.tandjscove.com/" },
     { name: "The Slice House", link: "https://www.theslicehouse.com/" },
+    { name: "Helen’s Cafe", link: "https://www.facebook.com/p/Helens-Cafe-Catering-100063791120258/" },
+    { name: "Brüdergarten", link: "https://www.brudergarten.com/new-events" },
+    { name: "Port of Leonardtown Winery", link: "https://www.polwinery.com/Visit-Us/Events" },
 ];
 
 export default function DiningSpecialsWidget() {

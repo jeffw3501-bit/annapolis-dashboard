@@ -13,14 +13,14 @@ interface Event {
 }
 
 export default function EventsWidget() {
-    const [events, setEvents] = useState<Event[]>([]);
+    const [events, setEvents] = useState<any[]>([]);
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
         const fetchEvents = async () => {
             try {
                 const res = await axios.get('/api/events');
-                setEvents(res.data.events || []);
+                setEvents(res.data);
             } catch (err) {
                 console.error(err);
             } finally {
@@ -31,18 +31,25 @@ export default function EventsWidget() {
         fetchEvents();
     }, []);
 
-    if (loading) return <div className="animate-pulse bg-white/5 rounded-xl h-48 w-full"></div>;
+    if (loading) return <div className="animate-pulse bg-white/90 rounded-xl h-48 w-full"></div>;
 
     return (
-        <div className="bg-yellow-50/90 backdrop-blur rounded-xl p-4 text-slate-800 border border-yellow-200 shadow-lg h-full overflow-hidden flex flex-col">
-            <div className="flex items-center justify-between mb-4 border-b border-yellow-200 pb-2">
+        <div className="h-full bg-white/90 backdrop-blur border border-slate-200 rounded-xl p-4 hover:border-blue-400/50 transition-all shadow-lg flex flex-col overflow-hidden">
+            <div className="flex items-center justify-between mb-4 border-b border-slate-100 pb-2">
                 <div className="flex items-center gap-2">
-                    <div className="p-1.5 rounded-md bg-amber-100 text-amber-600">
+                    <div className="p-1.5 rounded-md bg-indigo-100 text-indigo-600">
                         <CalendarDays className="w-4 h-4" />
                     </div>
-                    <h3 className="text-sm font-bold text-amber-900">Local Events</h3>
+                    <h3 className="text-sm font-bold text-slate-800">Local Events</h3>
                 </div>
-                <span className="text-[10px] text-amber-700/60 uppercase tracking-wider">Upcoming</span>
+                <a
+                    href="https://www.visitleonardtownmd.com/eventscalendar"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[10px] bg-indigo-50 text-indigo-600 px-2 py-1 rounded-full border border-indigo-100 hover:bg-indigo-100 transition-colors flex items-center gap-1"
+                >
+                    Full Calendar <ExternalLink className="w-2.5 h-2.5" />
+                </a>
             </div>
 
             <div className="space-y-3 overflow-y-auto pr-2 custom-scrollbar flex-grow">

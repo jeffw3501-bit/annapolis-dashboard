@@ -13,6 +13,7 @@ import DiningSpecialsWidget from '@/components/DiningSpecialsWidget';
 import FeaturedWidget from '@/components/FeaturedWidget';
 import BaseStatusWidget from '@/components/BaseStatusWidget';
 import TrashWidget from '@/components/TrashWidget';
+import SkycamWidget from '@/components/SkycamWidget';
 
 export default function Home() {
     return (
@@ -59,7 +60,7 @@ export default function Home() {
                         <TrashWidget />
                     </div>
 
-                    {/* Row 3: Marine (Fishing & Tides) + Featured */}
+                    {/* Row 3: Marine (Fishing & Tides) + Featured + Skycam */}
                     <div className="md:col-span-2 lg:col-span-1 min-h-[300px]">
                         <InteractiveTidesWidget />
                     </div>
@@ -68,6 +69,11 @@ export default function Home() {
                     </div>
                     <div className="md:col-span-2 lg:col-span-2 min-h-[300px]">
                         <FishingWidget />
+                    </div>
+
+                    {/* Row 4: Skycam (Full Width on mobile, 2 cols on large) */}
+                    <div className="md:col-span-2 lg:col-span-2 min-h-[300px]">
+                        <SkycamWidget />
                     </div>
 
                 </div>
