@@ -11,19 +11,22 @@ import PaxGateWidget from '@/components/PaxGateWidget';
 import GasWidget from '@/components/GasWidget';
 import DiningSpecialsWidget from '@/components/DiningSpecialsWidget';
 import FeaturedWidget from '@/components/FeaturedWidget';
+import BaseStatusWidget from '@/components/BaseStatusWidget';
+import TrashWidget from '@/components/TrashWidget';
 
 export default function Home() {
     return (
         <main className="min-h-screen text-slate-800 p-4 md:p-8 font-sans selection:bg-blue-500/30">
             <div className="max-w-7xl mx-auto space-y-6">
-                <header className="flex flex-col md:flex-row justify-between items-center gap-4 mb-8">
+                <header className="flex flex-col md:flex-row justify-between items-center gap-4 mb-4">
                     <div>
                         <h1 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-cyan-500 drop-shadow-sm">
-                            Leonardtown Dashboard
+                            Leonardtown Now
                         </h1>
-                        <p className="text-slate-600 text-sm font-medium">20650 Live Updates</p>
+                        <p className="text-slate-600 text-sm font-medium">Your Live Community Dashboard</p>
                     </div>
-                    <div className="w-full md:w-auto">
+                    <div className="w-full md:w-auto flex items-center gap-4">
+                        <BaseStatusWidget />
                         <ClockWidget />
                     </div>
                 </header>
@@ -45,7 +48,7 @@ export default function Home() {
                         <GasWidget />
                     </div>
 
-                    {/* Row 2: Events (2), Dining (1), Featured (1) */}
+                    {/* Row 2: Events (2), Dining (1), Trash (1) */}
                     <div className="md:col-span-2 min-h-[300px]">
                         <EventsWidget />
                     </div>
@@ -53,24 +56,24 @@ export default function Home() {
                         <DiningSpecialsWidget />
                     </div>
                     <div className="md:col-span-1">
-                        <FeaturedWidget />
+                        <TrashWidget />
                     </div>
 
-                    {/* Row 3: Marine (Fishing & Tides) */}
-                    <div className="md:col-span-2 lg:col-span-2 min-h-[300px]">
-                        <FishingWidget />
-                    </div>
+                    {/* Row 3: Marine (Fishing & Tides) + Featured */}
                     <div className="md:col-span-2 lg:col-span-1 min-h-[300px]">
                         <InteractiveTidesWidget />
                     </div>
                     <div className="md:col-span-2 lg:col-span-1 min-h-[300px]">
                         <FeaturedWidget />
                     </div>
+                    <div className="md:col-span-2 lg:col-span-2 min-h-[300px]">
+                        <FishingWidget />
+                    </div>
 
                 </div>
 
                 <footer className="text-center text-xs text-slate-500 font-medium mt-12 pb-4">
-                    Data sources: NWS, NOAA, MD DNR, Visit St. Mary's | Built for Leonardtown, MD
+                    Data sources: NWS, NOAA, MD DNR, Visit St. Mary's | Built for Leonardtown, MD | <a href="mailto:jakebotclaw@gmail.com" className="hover:text-slate-700 underline">Contact Us</a>
                 </footer>
             </div>
         </main>

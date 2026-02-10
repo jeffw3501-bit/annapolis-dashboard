@@ -37,7 +37,9 @@ export default function EventsWidget() {
         <div className="bg-yellow-50/90 backdrop-blur rounded-xl p-4 text-slate-800 border border-yellow-200 shadow-lg h-full overflow-hidden flex flex-col">
             <div className="flex items-center justify-between mb-4 border-b border-yellow-200 pb-2">
                 <div className="flex items-center gap-2">
-                    <CalendarDays className="w-5 h-5 text-amber-600" />
+                    <div className="p-1.5 rounded-md bg-amber-100 text-amber-600">
+                        <CalendarDays className="w-4 h-4" />
+                    </div>
                     <h3 className="text-sm font-bold text-amber-900">Local Events</h3>
                 </div>
                 <span className="text-[10px] text-amber-700/60 uppercase tracking-wider">Upcoming</span>

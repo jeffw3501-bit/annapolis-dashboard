@@ -67,8 +67,11 @@ export default function MilliesRunWidget() {
     return (
         <div className="bg-gradient-to-br from-slate-800 to-slate-900 rounded-xl p-4 text-white shadow-lg border border-white/10 flex flex-col items-center justify-center relative overflow-hidden">
             <div className="flex flex-col items-center text-center mb-2">
-                <div className="flex items-center gap-2 text-sm font-bold">
-                    <Activity className="w-4 h-4" /> Millie's Run Report
+                <div className="flex items-center gap-2 mb-1">
+                    <div className="p-1.5 rounded-md bg-white/10 text-green-400">
+                        <Activity className="w-4 h-4" />
+                    </div>
+                    <h3 className="text-sm font-bold">Millie's Run Report</h3>
                 </div>
                 <span className="text-[10px] italic font-light text-slate-300">
                     Your outdoor activity tracker (1hr)

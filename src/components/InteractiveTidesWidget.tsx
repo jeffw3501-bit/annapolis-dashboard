@@ -64,8 +64,10 @@ export default function InteractiveTidesWidget() {
     return (
         <div className="bg-emerald-50/90 backdrop-blur-md border border-emerald-200 rounded-xl p-4 text-slate-800 shadow-lg h-full flex flex-col">
             <div className="flex items-center gap-2 mb-4 border-b border-emerald-200/50 pb-2">
-                <Waves className="w-5 h-5 text-teal-600" />
-                <h3 className="text-lg font-bold text-teal-900">Tide Forecast (24h)</h3>
+                <div className="p-1.5 rounded-md bg-teal-100 text-teal-600">
+                    <Waves className="w-4 h-4" />
+                </div>
+                <h3 className="text-sm font-bold text-teal-900">Tide Forecast (24h)</h3>
             </div>
 
             <div className="flex-grow w-full h-48">

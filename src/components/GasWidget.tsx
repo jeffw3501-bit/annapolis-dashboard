@@ -36,10 +36,10 @@ export default function GasWidget() {
         <div className="h-full bg-slate-900/50 backdrop-blur border border-slate-700/50 rounded-xl p-4 hover:border-green-500/30 transition-all shadow-lg flex flex-col">
             <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2">
-                    <div className="p-1.5 rounded-md bg-green-500/10">
-                        <Fuel className="w-4 h-4 text-green-500" />
+                    <div className="p-1.5 rounded-md bg-green-500/10 text-green-500">
+                        <Fuel className="w-4 h-4" />
                     </div>
-                    <h3 className="text-sm font-medium text-slate-200">Fuel Prices</h3>
+                    <h3 className="text-sm font-bold text-slate-200">Fuel Prices</h3>
                 </div>
                 <span className="text-[10px] text-slate-500 uppercase tracking-wider font-semibold">Today</span>
             </div>
