@@ -21,6 +21,8 @@
 
 body {
   background: var(--background);
+  /* Background handled in layout.tsx via img tag for reliability */
+
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
