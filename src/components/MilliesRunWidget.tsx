@@ -78,10 +78,16 @@ export default function MilliesRunWidget() {
                 </span>
             </div>
 
-            <div className={`w-16 h-16 rounded-full ${colorMap[status]} ${glowMap[status]} flex items-center justify-center mb-2 transition-all duration-500 shrink-0`}>
-                <span className="text-3xl">
-                    {status === 'green' ? '🏃‍♀️' : status === 'yellow' ? '🤔' : '🏠'}
-                </span>
+            <div className={`w-20 h-20 rounded-full ${colorMap[status]} ${glowMap[status]} flex items-center justify-center mb-2 transition-all duration-500 shrink-0 overflow-hidden border-2 border-white/20`}>
+                <img
+                    src={
+                        status === 'green' ? '/images/millie/running.png' :
+                            status === 'yellow' ? '/images/millie/coat.png' :
+                                '/images/millie/sleeping.png'
+                    }
+                    alt={status}
+                    className="w-full h-full object-cover"
+                />
             </div>
 
             <div className="text-center">
