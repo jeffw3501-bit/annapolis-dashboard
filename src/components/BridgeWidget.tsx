@@ -32,22 +32,24 @@ export default function BridgeWidget() {
     }, []);
 
     return (
-        <div className="h-full bg-slate-900/50 backdrop-blur border border-slate-700/50 rounded-xl hover:border-blue-500/30 transition-all shadow-lg overflow-hidden group flex flex-col">
-            <div className="p-3 pb-2 flex flex-row items-center justify-between space-y-0 text-slate-100">
+        <div className="h-full bg-orange-50/90 backdrop-blur border border-orange-200 rounded-xl hover:border-amber-400/50 transition-all shadow-lg overflow-hidden group flex flex-col">
+            <div className="p-3 pb-2 flex flex-row items-center justify-between space-y-0 text-slate-800">
                 <div className="flex items-center gap-2">
-                    <Car className="w-4 h-4 text-blue-400" />
-                    <h3 className="text-sm font-medium text-slate-200">Bridge Status</h3>
+                    <div className="p-1.5 rounded-md bg-amber-100 text-amber-600">
+                        <Car className="w-4 h-4" />
+                    </div>
+                    <h3 className="text-sm font-bold text-amber-900">Bridge Status</h3>
                 </div>
                 <a
                     href="https://chart.maryland.gov/map/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs text-blue-400 hover:text-blue-300 flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity"
+                    className="text-xs text-amber-600 hover:text-amber-800 flex items-center gap-1 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity"
                 >
                     View Map <ExternalLink className="w-3 h-3" />
                 </a>
             </div>
-            <div className="flex-1 relative bg-black min-h-[200px] md:min-h-[auto]">
+            <div className="flex-1 relative bg-black min-h-[200px] md:min-h-[auto] border-y border-orange-200">
                 {/* Try Video first (Safari/iOS), else Overlay Image */}
                 <video
                     ref={videoRef}
@@ -67,6 +69,7 @@ export default function BridgeWidget() {
                     onError={(e) => (e.currentTarget.style.display = 'none')}
                 />
 
+                {/* Use the new standardized loading/overlay style if needed, or keep simple gradient */}
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-2 pointer-events-none">
                     <div className="flex justify-between items-end">
                         <p className="text-[10px] text-slate-300">Live MDOT Feed</p>
@@ -74,15 +77,15 @@ export default function BridgeWidget() {
                     </div>
                 </div>
             </div>
-            <div className="p-2 bg-slate-800/50 border-t border-slate-700/50">
-                <div className="flex items-center justify-between text-xs text-slate-400">
-                    <span>Thomas Johnson Bridge</span>
+            <div className="p-2 bg-orange-100/50 border-t border-orange-200 text-amber-900/80">
+                <div className="flex items-center justify-between text-xs">
+                    <span className="font-medium">Thomas Johnson Bridge</span>
                     <span className="flex items-center gap-1.5">
                         <span className="relative flex h-2 w-2">
-                            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                            <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75"></span>
+                            <span className="relative inline-flex rounded-full h-2 w-2 bg-green-600"></span>
                         </span>
-                        Live
+                        <span className="font-bold text-green-700">Live</span>
                     </span>
                 </div>
             </div>
