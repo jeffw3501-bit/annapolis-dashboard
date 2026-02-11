@@ -21,22 +21,22 @@ export default function Home() {
             {/* Custom Background with Overlay */}
             <div className="fixed inset-0 z-[-1]">
                 <img
-                    src="/images/dashboard-bg-collage.jpg"
-                    alt="Background Collage"
-                    className="w-full h-full object-cover opacity-60"
+                    src="/background.jpg"
+                    alt="Background"
+                    className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-black/40 backdrop-blur-[1px]"></div>
+                {/* No overlay as requested */}
             </div>
 
             <div className="max-w-7xl mx-auto space-y-6">
-                <header className="flex flex-col md:flex-row justify-between items-center gap-4 mb-4">
-                    <div>
-                        <h1 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-300 to-cyan-200 drop-shadow-md">
+                <header className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-8">
+                    <div className="bg-slate-900/60 backdrop-blur-md border border-white/10 rounded-2xl p-6 shadow-xl w-full md:w-auto">
+                        <h1 className="text-3xl md:text-5xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-blue-200 via-cyan-200 to-white drop-shadow-sm tracking-tight leading-tight">
                             Leonardtown Now
                         </h1>
-                        <p className="text-slate-300 text-sm font-medium">Your Live Community Dashboard</p>
+                        <p className="text-slate-200 text-sm md:text-lg font-medium mt-1 tracking-wide opacity-90">Your Live Community Dashboard</p>
                     </div>
-                    <div className="w-full md:w-auto flex items-center gap-4">
+                    <div className="w-full md:w-auto flex items-center gap-3 bg-slate-900/40 backdrop-blur-sm p-3 rounded-xl border border-white/5">
                         <BaseStatusWidget />
                         <ClockWidget />
                     </div>

@@ -28,15 +28,20 @@ export default function SkycamWidget() {
                 </a>
             </div>
 
-            <div className="flex-1 relative bg-black min-h-[200px] md:min-h-[auto] border-y border-slate-800">
-                <iframe
-                    src={streamUrl}
-                    className="absolute inset-0 w-full h-full"
-                    frameBorder="0"
-                    allowFullScreen
-                    scrolling="no"
-                    title="Leonardtown Skycam"
-                />
+            <div className="flex-1 relative bg-black min-h-[200px] md:min-h-[auto] border-y border-slate-800 group-hover:opacity-90 transition-opacity">
+                {/* Fallback to a static placeholder with a link since direct stream is hidden/protected */}
+                <a
+                    href="https://www.fox5dc.com/skycam-leonardtown-md"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="absolute inset-0 flex items-center justify-center bg-slate-900"
+                >
+                    <div className="text-center p-4">
+                        <Video className="w-12 h-12 text-slate-600 mx-auto mb-2" />
+                        <p className="text-sm font-bold text-slate-400">View Live Feed</p>
+                        <p className="text-xs text-slate-500 mt-1">on FOX 5 DC</p>
+                    </div>
+                </a>
 
                 {/* Overlay for branding/credit */}
                 <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-2 pointer-events-none">
