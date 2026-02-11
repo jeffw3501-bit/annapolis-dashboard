@@ -33,15 +33,15 @@ const STATIONS = [
 
 export default function GasWidget() {
     return (
-        <div className="h-full bg-orange-50/90 backdrop-blur border border-orange-200 rounded-xl p-4 hover:border-amber-400/50 transition-all shadow-lg flex flex-col">
+        <div className="h-full bg-red-50/90 backdrop-blur border border-red-200 rounded-xl p-4 hover:border-red-400/50 transition-all shadow-lg flex flex-col">
             <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2">
-                    <div className="p-1.5 rounded-md bg-amber-100 text-amber-600">
+                    <div className="p-1.5 rounded-md bg-red-100 text-red-600">
                         <Fuel className="w-4 h-4" />
                     </div>
-                    <h3 className="text-sm font-bold text-amber-900">Fuel Prices</h3>
+                    <h3 className="text-sm font-bold text-red-900">Fuel Prices</h3>
                 </div>
-                <span className="text-[10px] text-amber-700/60 uppercase tracking-wider font-semibold">Today</span>
+                <span className="text-[10px] text-red-700/60 uppercase tracking-wider font-semibold">Today</span>
             </div>
 
             <div className="flex-1 flex flex-col gap-2">
@@ -55,7 +55,7 @@ export default function GasWidget() {
                     >
                         <div className="flex justify-between items-start mb-1">
                             <span className={`text-sm font-bold ${station.color}`}>{station.name}</span>
-                            <ExternalLink className="w-3 h-3 text-slate-400 group-hover:text-amber-500" />
+                            <ExternalLink className="w-3 h-3 text-slate-400 group-hover:text-red-500" />
                         </div>
 
                         <div className="flex items-center gap-1 mb-2">
@@ -78,8 +78,8 @@ export default function GasWidget() {
                 ))}
             </div>
 
-            <div className="mt-3 pt-3 border-t border-orange-200 text-center">
-                <p className="text-[10px] text-amber-700/50">
+            <div className="mt-3 pt-3 border-t border-red-200 text-center">
+                <p className="text-[10px] text-red-700/50">
                     Prices subject to change.
                 </p>
             </div>

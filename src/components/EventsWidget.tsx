@@ -20,7 +20,7 @@ export default function EventsWidget() {
         const fetchEvents = async () => {
             try {
                 const res = await axios.get('/api/events');
-                setEvents(res.data);
+                setEvents(res.data.events || []);
             } catch (err) {
                 console.error(err);
             } finally {

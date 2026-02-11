@@ -32,24 +32,24 @@ export default function BridgeWidget() {
     }, []);
 
     return (
-        <div className="h-full bg-orange-50/90 backdrop-blur border border-orange-200 rounded-xl hover:border-amber-400/50 transition-all shadow-lg overflow-hidden group flex flex-col">
+        <div className="h-full bg-red-50/90 backdrop-blur border border-red-200 rounded-xl hover:border-red-400/50 transition-all shadow-lg overflow-hidden group flex flex-col">
             <div className="p-3 pb-2 flex flex-row items-center justify-between space-y-0 text-slate-800">
                 <div className="flex items-center gap-2">
-                    <div className="p-1.5 rounded-md bg-amber-100 text-amber-600">
+                    <div className="p-1.5 rounded-md bg-red-100 text-red-600">
                         <Car className="w-4 h-4" />
                     </div>
-                    <h3 className="text-sm font-bold text-amber-900">Bridge Status</h3>
+                    <h3 className="text-sm font-bold text-red-900">Bridge Status</h3>
                 </div>
                 <a
                     href="https://chart.maryland.gov/map/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs text-amber-600 hover:text-amber-800 flex items-center gap-1 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity"
+                    className="text-xs text-red-600 hover:text-red-800 flex items-center gap-1 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity"
                 >
                     View Map <ExternalLink className="w-3 h-3" />
                 </a>
             </div>
-            <div className="flex-1 relative bg-black min-h-[200px] md:min-h-[auto] border-y border-orange-200">
+            <div className="flex-1 relative bg-black min-h-[200px] md:min-h-[auto] border-y border-red-200">
                 {/* Try Video first (Safari/iOS), else Overlay Image */}
                 <video
                     ref={videoRef}
@@ -77,7 +77,7 @@ export default function BridgeWidget() {
                     </div>
                 </div>
             </div>
-            <div className="p-2 bg-orange-100/50 border-t border-orange-200 text-amber-900/80">
+            <div className="p-2 bg-red-100/50 border-t border-red-200 text-red-900/80">
                 <div className="flex items-center justify-between text-xs">
                     <span className="font-medium">Thomas Johnson Bridge</span>
                     <span className="flex items-center gap-1.5">
