@@ -41,7 +41,9 @@ export default function GasWidget() {
                     </div>
                     <h3 className="text-sm font-bold text-red-900">Fuel Prices</h3>
                 </div>
-                <span className="text-[10px] text-red-700/60 uppercase tracking-wider font-semibold">Today</span>
+                <span className="text-[10px] text-red-700/60 uppercase tracking-wider font-semibold">
+                    Updated {new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
+                </span>
             </div>
 
             <div className="flex-1 flex flex-col gap-2">

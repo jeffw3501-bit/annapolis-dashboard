@@ -25,7 +25,7 @@ export default function Home() {
                     alt="Background Collage"
                     className="w-full h-full object-cover opacity-60"
                 />
-                <div className="absolute inset-0 bg-slate-900/80 backdrop-blur-[2px]"></div>
+                <div className="absolute inset-0 bg-black/40 backdrop-blur-[1px]"></div>
             </div>
 
             <div className="max-w-7xl mx-auto space-y-6">

@@ -42,12 +42,12 @@ export default function PaxGateWidget() {
                     <h3 className="text-sm font-bold text-red-900">Base Traffic</h3>
                 </div>
                 <a
-                    href="https://www.facebook.com/NASPaxRiver/"
+                    href="https://chart.maryland.gov/map/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-xs text-red-700 hover:text-red-800 flex items-center gap-1 bg-red-100 px-2 py-1 rounded-full border border-red-200 hover:bg-red-200 transition-colors"
                 >
-                    Check Status <ExternalLink className="w-3 h-3" />
+                    View Live Cam <ExternalLink className="w-3 h-3" />
                 </a>
             </div>
 

@@ -46,7 +46,7 @@ export default function BridgeWidget() {
                     rel="noopener noreferrer"
                     className="text-xs text-red-600 hover:text-red-800 flex items-center gap-1 opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity"
                 >
-                    View Map <ExternalLink className="w-3 h-3" />
+                    View Live Cam <ExternalLink className="w-3 h-3" />
                 </a>
             </div>
             <div className="flex-1 relative bg-black min-h-[200px] md:min-h-[auto] border-y border-red-200">
