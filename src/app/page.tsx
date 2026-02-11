@@ -1,4 +1,4 @@
-import ClockWidget from '@/components/ClockWidget';
+import HeaderDate from '@/components/HeaderDate';
 import WeatherWidget from '@/components/WeatherWidget';
 import InteractiveTidesWidget from '@/components/InteractiveTidesWidget';
 import FishingWidget from '@/components/FishingWidget';
@@ -35,10 +35,10 @@ export default function Home() {
                             Leonardtown Now
                         </h1>
                         <p className="text-slate-200 text-sm md:text-lg font-medium mt-1 tracking-wide opacity-90">Your Live Community Dashboard</p>
+                        <HeaderDate />
                     </div>
-                    <div className="w-full md:w-auto flex items-center gap-3 bg-slate-900/40 backdrop-blur-sm p-3 rounded-xl border border-white/5">
+                    <div className="w-full md:w-auto flex flex-col-reverse md:flex-row items-center gap-3 bg-slate-900/40 backdrop-blur-sm p-3 rounded-xl border border-white/5">
                         <BaseStatusWidget />
-                        <ClockWidget />
                     </div>
                 </header>
 
