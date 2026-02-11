@@ -17,14 +17,24 @@ import SkycamWidget from '@/components/SkycamWidget';
 
 export default function Home() {
     return (
-        <main className="min-h-screen text-slate-800 p-4 md:p-8 font-sans selection:bg-blue-500/30">
+        <main className="min-h-screen text-slate-100 p-4 md:p-8 font-sans selection:bg-blue-500/30 relative">
+            {/* Custom Background with Overlay */}
+            <div className="fixed inset-0 z-[-1]">
+                <img
+                    src="/images/dashboard-bg-collage.jpg"
+                    alt="Background Collage"
+                    className="w-full h-full object-cover opacity-60"
+                />
+                <div className="absolute inset-0 bg-slate-900/80 backdrop-blur-[2px]"></div>
+            </div>
+
             <div className="max-w-7xl mx-auto space-y-6">
                 <header className="flex flex-col md:flex-row justify-between items-center gap-4 mb-4">
                     <div>
-                        <h1 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-cyan-500 drop-shadow-sm">
+                        <h1 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-300 to-cyan-200 drop-shadow-md">
                             Leonardtown Now
                         </h1>
-                        <p className="text-slate-600 text-sm font-medium">Your Live Community Dashboard</p>
+                        <p className="text-slate-300 text-sm font-medium">Your Live Community Dashboard</p>
                     </div>
                     <div className="w-full md:w-auto flex items-center gap-4">
                         <BaseStatusWidget />
@@ -78,8 +88,8 @@ export default function Home() {
 
                 </div>
 
-                <footer className="text-center text-xs text-slate-500 font-medium mt-12 pb-4">
-                    Data sources: NWS, NOAA, MD DNR, Visit St. Mary's | Built for Leonardtown, MD | <a href="mailto:jakebotclaw@gmail.com" className="hover:text-slate-700 underline">Contact Us</a>
+                <footer className="text-center text-xs text-slate-400 font-medium mt-12 pb-4">
+                    Data sources: NWS, NOAA, MD DNR, Visit St. Mary's | Built for Leonardtown, MD | <a href="mailto:jakebotclaw@gmail.com" className="hover:text-slate-200 underline">Contact Us</a>
                 </footer>
             </div>
         </main>
